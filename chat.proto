@@ -909,6 +909,7 @@ enum PresenceState {
     Offline = 1;
     Away = 2;
     Online = 3;
+    OnCall = 4;
 }
 
 // When a notification on a new message shall be created.
